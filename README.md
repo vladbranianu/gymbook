@@ -1,6 +1,6 @@
 # GymBook
 
-Offline-first Android workout tracker. Log exercises set by set, track personal records, and review progress over time. Published on Google Play (500+ installs, no marketing).
+Offline-first Android workout tracker. Log exercises set by set, track personal records, and review progress over time. Published on Google Play (1000+ installs, no marketing).
 
 - **Language / UI:** Kotlin, Jetpack Compose (Material, dark theme, custom Canvas charts)
 - **Architecture:** single-activity, MVVM, unidirectional state via `StateFlow`
